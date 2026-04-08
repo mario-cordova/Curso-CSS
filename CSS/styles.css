@@ -1,0 +1,31 @@
+/*Estilo para la página Index*/
+li{
+    color:blue;
+}
+
+.segundoparrafo {
+    color:black;
+}
+
+#pizzalc {
+    color:green;
+    font-weight: bold;
+}
+
+/*Estilo para la página de pseudoclases*/
+a:link{
+    color:red
+}
+
+a:visited {
+    color:green
+}
+
+a:hover {
+    background-color:yellow;
+    color:red
+}
+
+a:active{
+    background-color: brown;
+}
